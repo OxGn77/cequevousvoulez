@@ -18,8 +18,6 @@ jobs:
       - name: Installer les dépendances
         run: npm install
       - name: Lancer les tests
-        run: npm test
-      - name : Faire tout les tests
-        run: xdotool key a
+        run: npm test a q 
       - name: Construire le projet
         run : npm run build
